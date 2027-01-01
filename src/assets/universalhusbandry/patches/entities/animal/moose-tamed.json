@@ -1,0 +1,49 @@
+[
+    {
+        "side": "server",
+        "op": "addMerge",
+        "file": "game:entities/animal/mammal/hooved/moose-tamed.json",
+        "path": "/behaviorConfigs/multiply",
+        "value": {
+            "enabledbytype": {
+                "*-female": true,
+                "*": false
+            },
+            "spawnentitycodes": [
+                {
+                    "code": "deer-{type}-baby-male"
+                },
+                {
+                    "code": "deer-{type}-baby-female"
+                }
+            ],
+            "requiresnearbyentitycode": "tameddeer-{type}-adult-male",
+			"requiresnearbyentityrange": 10,
+			"spawnquantitymin": 1,
+			"spawnquantitymax": 2,
+			"spawnquantitychance": 0.00001,
+			"pregnancydays": 40,
+			"multiplycooldowndaysmin": 8,
+			"multiplycooldowndaysmax": 22,
+			"portionseatenformultiply": 16
+        }
+    },
+    {
+        "side": "server",
+        "op": "addMerge",
+        "file": "game:entities/animal/mammal/hooved/moose-tamed.json",
+        "path": "/client/behaviors/-",
+        "value": {
+            "code": "multiply"
+        }
+    },
+    {
+        "side": "server",
+        "op": "addMerge",
+        "file": "game:entities/animal/mammal/hooved/moose-tamed.json",
+        "path": "/server/behaviors/-",
+        "value": {
+            "code": "multiply"
+        }
+    }
+]

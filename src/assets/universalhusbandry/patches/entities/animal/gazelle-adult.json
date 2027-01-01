@@ -1,37 +1,10 @@
 [
     {
         "side": "server",
-        "op": "add",
+        "op": "addMerge",
         "file": "game:entities/animal/mammal/hooved/gazelle-adult.json",
-        "path": "/client/behaviors/-",
+        "path": "/behaviorConfigs/multiply",
         "value": {
-            "code": "multiply",
-            "enabledByType": {
-                "*-female": true,
-                "*": false
-            }
-        }
-    },
-    {
-        "side": "server",
-        "op": "add",
-        "file": "game:entities/animal/mammal/hooved/gazelle-adult.json",
-        "path": "/client/animations/-",
-        "value": {
-            "code": "eat",
-            "animation": "Eat",
-            "easeInSpeed": 4,
-            "easeOutSpeed": 4,
-            "blendMode": "Average"
-        }
-    },
-    {
-        "side": "server",
-        "op": "add",
-        "file": "game:entities/animal/mammal/hooved/gazelle-adult.json",
-        "path": "/server/behaviors/-",
-        "value": {
-            "code": "multiply",
             "enabledByType": {
                 "*-female": true,
                 "*": false
@@ -52,6 +25,37 @@
             "multiplyCooldownDaysMin": 6,
             "multiplyCooldownDaysMax": 12,
             "portionsEatenForMultiply": 10
+        }
+    },
+    {
+        "side": "server",
+        "op": "addMerge",
+        "file": "game:entities/animal/mammal/hooved/gazelle-adult.json",
+        "path": "/client/behaviors/-",
+        "value": {
+            "code": "multiply"
+        }
+    },
+    {
+        "side": "server",
+        "op": "add",
+        "file": "game:entities/animal/mammal/hooved/gazelle-adult.json",
+        "path": "/server/behaviors/-",
+        "value": {
+            "code": "multiply"
+        }
+    },
+    {
+        "side": "server",
+        "op": "addMerge",
+        "file": "game:entities/animal/mammal/hooved/gazelle-adult.json",
+        "path": "/client/animations/-",
+        "value": {
+            "code": "eat",
+            "animation": "Eat",
+            "easeInSpeed": 4,
+            "easeOutSpeed": 4,
+            "blendMode": "Average"
         }
     }
 ]

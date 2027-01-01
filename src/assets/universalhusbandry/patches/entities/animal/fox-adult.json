@@ -1,24 +1,10 @@
 [
     {
         "side": "server",
-        "op": "add",
+        "op": "addMerge",
         "file": "game:entities/animal/mammal/fox-adult.json",
-        "path": "/client/behaviors/-",
+        "path": "/behaviorConfigs/multiply",
         "value": {
-            "code": "multiply",
-            "enabledByType": {
-                "*-female": true,
-                "*": false
-            }
-        }
-    },
-    {
-        "side": "server",
-        "op": "add",
-        "file": "game:entities/animal/mammal/fox-adult.json",
-        "path": "/server/behaviors/-",
-        "value": {
-            "code": "multiply",
             "enabledByType": {
                 "*-female": true,
                 "*": false
@@ -39,6 +25,24 @@
             "multiplyCooldownDaysMin": 2,
             "multiplyCooldownDaysMax": 6,
             "portionsEatenForMultiply": 4
+        }
+    },
+    {
+        "side": "server",
+        "op": "add",
+        "file": "game:entities/animal/mammal/fox-adult.json",
+        "path": "/client/behaviors/-",
+        "value": {
+            "code": "multiply"
+        }
+    },
+    {
+        "side": "server",
+        "op": "add",
+        "file": "game:entities/animal/mammal/fox-adult.json",
+        "path": "/server/behaviors/-",
+        "value": {
+            "code": "multiply"
         }
     }
 ]

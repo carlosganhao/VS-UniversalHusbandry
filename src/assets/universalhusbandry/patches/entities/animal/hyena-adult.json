@@ -1,24 +1,10 @@
 [
     {
         "side": "server",
-        "op": "add",
+        "op": "addMerge",
         "file": "game:entities/animal/mammal/hyena-adult.json",
-        "path": "/client/behaviors/-",
+        "path": "/behaviorConfigs/multiply",
         "value": {
-            "code": "multiply",
-            "enabledByType": {
-                "*-female": true,
-                "*": false
-            }
-        }
-    },
-    {
-        "side": "server",
-        "op": "add",
-        "file": "game:entities/animal/mammal/hyena-adult.json",
-        "path": "/server/behaviors/-",
-        "value": {
-            "code": "multiply",
             "enabledByType": {
                 "*-female": true,
                 "*": false
@@ -33,12 +19,30 @@
             ],
             "requiresNearbyEntityCode": "hyena-{type}-adult-male",
             "requiresNearbyEntityRange": 10,
-            "spawnQuantityMin": 1,
-            "spawnQuantityMax": 4,
-            "pregnancyDays": 16,
-            "multiplyCooldownDaysMin": 4,
-            "multiplyCooldownDaysMax": 8,
+			"spawnQuantityChance": 0.25,
+			"spawnQuantityMax": 9,
+			"pregnancyDays": 13,
+            "multiplyCooldownDaysMin": 12,
+            "multiplyCooldownDaysMax": 24,
             "portionsEatenForMultiply": 8
+        }
+    },
+    {
+        "side": "server",
+        "op": "addMerge",
+        "file": "game:entities/animal/mammal/hyena-adult.json",
+        "path": "/client/behaviors/-",
+        "value": {
+            "code": "multiply"
+        }
+    },
+    {
+        "side": "server",
+        "op": "addMerge",
+        "file": "game:entities/animal/mammal/hyena-adult.json",
+        "path": "/server/behaviors/-",
+        "value": {
+            "code": "multiply"
         }
     }
 ]

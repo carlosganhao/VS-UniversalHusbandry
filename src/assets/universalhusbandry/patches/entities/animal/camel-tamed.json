@@ -1,0 +1,49 @@
+[
+    {
+        "side": "server",
+        "op": "addMerge",
+        "file": "game:entities/animal/mammal/camel-tamed.json",
+        "path": "/behaviorConfigs/multiply",
+        "value": {
+			"enabledByType": {
+                "*-female": true,
+                "*": false
+            },
+			"spawnEntityCodes": [
+                {
+                    "code":"camel-{type}-baby-male"
+                },
+                {
+                    "code": "camel-{type}-baby-female"
+                }
+            ],
+			"requiresNearbyEntityCode": "tamedcamel-{type}-adult-male",
+			"requiresNearbyEntityRange": 10,
+			"spawnQuantityMin": 1,
+			"spawnQuantityMax": 2,
+			"spawnQuantityChance": 0.00001,
+			"pregnancyDays": 40,
+			"multiplyCooldownDaysMin": 8,
+			"multiplyCooldownDaysMax": 22,
+			"portionsEatenForMultiply": 16
+        }
+    }
+    ,{
+        "side": "server",
+        "op": "addMerge",
+        "file": "game:entities/animal/mammal/camel-tamed.json",
+        "path": "/client/behaviors/-",
+        "value": {
+            "code": "multiply"
+        }
+    },
+    {
+        "side": "server",
+        "op": "addMerge",
+        "file": "game:entities/animal/mammal/camel-tamed.json",
+        "path": "/server/behaviors/-",
+        "value": {
+            "code": "multiply"
+        }
+    }
+]

@@ -1,24 +1,10 @@
 [
     {
         "side": "server",
-        "op": "add",
+        "op": "addMerge",
         "file": "game:entities/animal/mammal/bear-adult.json",
-        "path": "/client/behaviors/-",
+        "path": "/behaviorConfigs/multiply",
         "value": {
-            "code": "multiply",
-            "enabledByType": {
-                "*-female": true,
-                "*": false
-            }
-        }
-    },
-    {
-        "side": "server",
-        "op": "add",
-        "file": "game:entities/animal/mammal/bear-adult.json",
-        "path": "/server/behaviors/-",
-        "value": {
-            "code": "multiply",
             "enabledByType": {
                 "*-female": true,
                 "*": false
@@ -42,8 +28,26 @@
         }
     },
     {
+        "side": "server",
+        "op": "addMerge",
+        "file": "game:entities/animal/mammal/bear-adult.json",
+        "path": "/client/behaviors/-",
+        "value": {
+            "code": "multiply"
+        }
+    },
+    {
+        "side": "server",
+        "op": "addMerge",
+        "file": "game:entities/animal/mammal/bear-adult.json",
+        "path": "/server/behaviors/-",
+        "value": {
+            "code": "multiply"
+        }
+    },
+    {
         "side": "universal",
-        "op": "add",
+        "op": "addMerge",
         "file": "game:entities/animal/mammal/bear-adult.json",
         "path": "/attributes/creatureDietByType/bear-sun-*/weightedFoodTags/-",
         "value": { "weight": 1, "code": "fruitmash" }
